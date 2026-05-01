@@ -6,4 +6,11 @@ export default defineConfig({
   plugins: [svelte()],
   // Relative base so assets work on GitHub Pages (/repo/) and custom domains.
   base: './',
+  server: {
+    watch: {
+      // Native watchers often miss saves on Windows (OneDrive, AV, etc.).
+      usePolling: true,
+      interval: 150,
+    },
+  },
 })

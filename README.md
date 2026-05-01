@@ -1,4 +1,4 @@
-# Neebesuka
+# Nebesuka
 
 Small **smoke-free day tracker** that runs entirely in the browser: start date, live day count, reset, multiple people (with two sample profiles you can edit in code), and short health-timeline trivia. Data is stored with `localStorage` (no server database).
 
@@ -11,23 +11,23 @@ npm install
 npm run dev
 ```
 
-## Deploy to GitHub (`neebesuka` repository)
+## Deploy to GitHub (`nebesuka` repository)
 
-1. Create a new empty repository on GitHub named **`neebesuka`** (under your account).
+1. Create a new empty repository on GitHub named **`nebesuka`** (under your account).
 2. From this folder:
 
    ```bash
    git init
    git add .
-   git commit -m "Initial Neebesuka smoke-free tracker"
+   git commit -m "Initial Nebesuka smoke-free tracker"
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/neebesuka.git
+   git remote add origin https://github.com/YOUR_USERNAME/nebesuka.git
    git push -u origin main
    ```
 
 3. In the repo on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions** (use the included workflow).
 
-The site will be published at `https://YOUR_USERNAME.github.io/neebesuka/`. The Vite config uses `base: './'` so assets load correctly under that path.
+The site will be published at `https://YOUR_USERNAME.github.io/nebesuka/`. The Vite config uses `base: './'` so assets load correctly under that path.
 
 ### Custom domain (optional)
 

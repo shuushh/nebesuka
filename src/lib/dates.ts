@@ -1,3 +1,28 @@
+import type { Person } from './types';
+
+/** Latest calendar day from reset history (counter anchor); falls back to original start */
+export function counterStartDate(p: Person): string {
+	if (!p.resetDailyLog.length) return p.startDate;
+	return p.resetDailyLog.reduce(
+		(latest, b) => (b.date > latest ? b.date : latest),
+		p.resetDailyLog[0].date,
+	);
+}
+
+/** Total reset button presses across all logged days */
+export function totalResetEvents(p: Person): number {
+	return p.resetDailyLog.reduce((sum, b) => sum + b.count, 0);
+}
+
+/** Human-readable local calendar label for YYYY-MM-DD */
+export function formatLocalDateLabel(iso: string): string {
+	return parseLocalDate(iso).toLocaleDateString(undefined, {
+		year: 'numeric',
+		month: 'long',
+		day: 'numeric',
+	});
+}
+
 /** Today as YYYY-MM-DD in local timezone */
 export function todayISO(): string {
 	const d = new Date();
