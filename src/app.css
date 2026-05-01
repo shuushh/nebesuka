@@ -1,0 +1,225 @@
+:root {
+	--bg: #0f1419;
+	--surface: #1a222d;
+	--border: #2d3845;
+	--text: #c8d0da;
+	--muted: #7a8796;
+	--heading: #f0f4f8;
+	--accent: #3ecf8e;
+	--accent-dim: rgba(62, 207, 142, 0.15);
+	--danger: #f87171;
+	--danger-dim: rgba(248, 113, 113, 0.12);
+	--radius: 12px;
+	--font: 'Segoe UI', system-ui, sans-serif;
+	font-family: var(--font);
+	line-height: 1.5;
+	color: var(--text);
+	background: var(--bg);
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+}
+
+#app {
+	min-height: 100vh;
+	max-width: 520px;
+	margin: 0 auto;
+	padding: 1.25rem 1rem 2rem;
+}
+
+.layout {
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+}
+
+.header h1 {
+	margin: 0;
+	font-size: 1.75rem;
+	font-weight: 700;
+	letter-spacing: -0.03em;
+	color: var(--heading);
+}
+
+.tagline {
+	margin: 0.35rem 0 0;
+	font-size: 0.95rem;
+	color: var(--muted);
+}
+
+.tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.tab {
+	border: 1px solid var(--border);
+	background: var(--surface);
+	color: var(--text);
+	padding: 0.45rem 0.85rem;
+	border-radius: 999px;
+	font-size: 0.9rem;
+	cursor: pointer;
+	transition: border-color 0.15s, background 0.15s;
+}
+
+.tab:hover {
+	border-color: var(--muted);
+}
+
+.tab.active {
+	border-color: var(--accent);
+	background: var(--accent-dim);
+	color: var(--heading);
+}
+
+.tab.add {
+	border-style: dashed;
+	color: var(--muted);
+}
+
+.card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 1.25rem;
+}
+
+.hero-card .label {
+	margin: 0;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--muted);
+}
+
+.counter {
+	margin: 0.35rem 0 1rem;
+	font-size: 3.5rem;
+	font-weight: 800;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: var(--accent);
+	font-variant-numeric: tabular-nums;
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	font-size: 0.85rem;
+	color: var(--muted);
+}
+
+.field input[type='date'] {
+	background: var(--bg);
+	border: 1px solid var(--border);
+	color: var(--heading);
+	border-radius: 8px;
+	padding: 0.5rem 0.65rem;
+	font: inherit;
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.65rem;
+	margin-top: 1rem;
+}
+
+.btn {
+	border-radius: 8px;
+	padding: 0.55rem 1rem;
+	font-size: 0.9rem;
+	font-weight: 600;
+	cursor: pointer;
+	border: 1px solid transparent;
+	font-family: inherit;
+}
+
+.btn.danger {
+	background: var(--danger-dim);
+	color: var(--danger);
+	border-color: rgba(248, 113, 113, 0.35);
+}
+
+.btn.danger:hover {
+	background: rgba(248, 113, 113, 0.22);
+}
+
+.btn.ghost {
+	background: transparent;
+	color: var(--muted);
+	border-color: var(--border);
+}
+
+.btn.ghost:hover {
+	border-color: var(--muted);
+	color: var(--text);
+}
+
+.trivia h2 {
+	margin: 0 0 0.35rem;
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--muted);
+	font-weight: 600;
+}
+
+.trivia h3 {
+	margin: 0 0 0.5rem;
+	font-size: 1.1rem;
+	color: var(--heading);
+	font-weight: 600;
+}
+
+.trivia p {
+	margin: 0;
+	font-size: 0.95rem;
+}
+
+.fine-print {
+	margin-top: 1rem !important;
+	font-size: 0.75rem !important;
+	color: var(--muted);
+	line-height: 1.45;
+}
+
+.footer {
+	margin-top: auto;
+	padding-top: 0.5rem;
+}
+
+.footer p {
+	margin: 0;
+	font-size: 0.78rem;
+	color: var(--muted);
+	line-height: 1.45;
+}
+
+.footer code {
+	font-size: 0.72rem;
+	background: var(--surface);
+	padding: 0.1rem 0.35rem;
+	border-radius: 4px;
+	border: 1px solid var(--border);
+}
+
+@media (min-width: 480px) {
+	.counter {
+		font-size: 4.25rem;
+	}
+}
