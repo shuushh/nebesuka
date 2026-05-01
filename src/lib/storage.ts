@@ -1,7 +1,7 @@
 import type { AppState, Person } from './types';
 import { seedPeople } from './seed';
 
-const STORAGE_KEY = 'nebesuka-v1';
+const STORAGE_KEY = 'neebesuka-v1';
 
 function freshState(): AppState {
 	const people = seedPeople();

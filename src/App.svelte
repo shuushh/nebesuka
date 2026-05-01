@@ -69,7 +69,7 @@
 
 <div class="layout">
 	<header class="header">
-		<h1>Nebesuka</h1>
+		<h1>Neebesuka</h1>
 		<p class="tagline">Smoke-free day tracker — data stays in your browser.</p>
 	</header>
 

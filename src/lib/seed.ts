@@ -8,7 +8,8 @@ import { todayISO } from './dates';
 export function seedPeople(): Person[] {
 	const start = todayISO();
 	return [
-		{ id: 'seed-1', name: 'Alex', startDate: start },
-		{ id: 'seed-2', name: 'Sam', startDate: start },
+		{ id: 'seed-1', name: 'Kornelija', startDate: start },
+		{ id: 'seed-2', name: 'Justas', startDate: start },
+		{ id: 'seed-3', name: 'Alvydas3', startDate: start },
 	];
 }
